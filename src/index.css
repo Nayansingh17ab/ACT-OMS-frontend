@@ -104,11 +104,6 @@ body {
   width: var(--sidebar-compact-width);
 }
 
-/* Hover Expand compactness */
-.sidebar.compact:hover {
-  width: var(--sidebar-width);
-}
-
 /* Sidebar Header Brand */
 .brand {
   height: var(--topbar-height);
@@ -122,7 +117,7 @@ body {
   overflow: hidden;
 }
 
-.sidebar.compact:not(:hover) .brand {
+.sidebar.compact .brand {
   padding: 0 12px;
   justify-content: center;
 }
@@ -157,7 +152,7 @@ body {
   transition: var(--transition-smooth);
 }
 
-.sidebar.compact:not(:hover) .brand-name {
+.sidebar.compact .brand-name {
   opacity: 0;
   width: 0;
   pointer-events: none;
@@ -169,7 +164,7 @@ body {
   align-items: center;
 }
 
-.sidebar.compact:not(:hover) .sidenav-toggle-container {
+.sidebar.compact .sidenav-toggle-container {
   display: none;
 }
 
@@ -248,7 +243,7 @@ body {
   white-space: nowrap;
 }
 
-.sidebar.compact:not(:hover) .nav-label {
+.sidebar.compact .nav-label {
   opacity: 0;
   padding: 0;
   height: 0;
@@ -294,7 +289,7 @@ body {
   flex-shrink: 0;
 }
 
-.sidebar.compact:not(:hover) .nav-icon {
+.sidebar.compact .nav-icon {
   margin-right: 0;
 }
 
@@ -302,7 +297,7 @@ body {
   transition: opacity 0.2s;
 }
 
-.sidebar.compact:not(:hover) .nav-text {
+.sidebar.compact .nav-text {
   opacity: 0;
   width: 0;
   overflow: hidden;
@@ -322,7 +317,7 @@ body {
   background-color: var(--accent);
 }
 
-.sidebar.compact:not(:hover) .nav-badge {
+.sidebar.compact .nav-badge {
   display: none;
 }
 
@@ -338,7 +333,7 @@ body {
   transform: rotate(90deg);
 }
 
-.sidebar.compact:not(:hover) .nav-arrow {
+.sidebar.compact .nav-arrow {
   display: none;
 }
 
@@ -355,7 +350,7 @@ body {
   transition: max-height 0.35s cubic-bezier(1, 0, 1, 0);
 }
 
-.sidebar.compact:not(:hover) .submenu {
+.sidebar.compact .submenu {
   display: none;
 }
 
@@ -377,7 +372,7 @@ body {
   opacity: 0.8;
 }
 
-.sidebar.compact:not(:hover) .nav-bullet {
+.sidebar.compact .nav-bullet {
   display: none;
 }
 

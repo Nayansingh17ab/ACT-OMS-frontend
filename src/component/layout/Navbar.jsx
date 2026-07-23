@@ -1,4 +1,3 @@
-import React from 'react';
 import SearchBox from '../navbarComponents/SearchBox';
 import NotificationMenu from '../navbarComponents/NotificationMenu';
 import CartMenu from '../navbarComponents/CartMenu';

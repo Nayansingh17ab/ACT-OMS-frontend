@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
 import Navbar from './Navbar';
 import Sidebar from './Sidebar';
@@ -32,7 +32,6 @@ export default function Layout() {
       {/* Sidebar Navigation */}
       <Sidebar
         isCompact={isCompact}
-        onToggleSidenav={handleToggleSidenav}
         activeMenu={getActiveMenuName()}
       />
 

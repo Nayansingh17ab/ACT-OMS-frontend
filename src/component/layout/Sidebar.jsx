@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 
 // Reusable SVG replicas of Material Icons used in the Sidenav Menu
@@ -14,7 +14,7 @@ const Icons = {
   )
 };
 
-export default function Sidebar({ isCompact, onToggleSidenav, activeMenu }) {
+export default function Sidebar({ isCompact, activeMenu }) {
   // Track open states for Master Menu dropdowns
   const [openSubmenus, setOpenSubmenus] = useState({
     master: true // Default open for premium visual layout
@@ -49,17 +49,6 @@ export default function Sidebar({ isCompact, onToggleSidenav, activeMenu }) {
         <div className="brand-logo-container">
           <span className="brand-logo">A</span>
           <span className="brand-name">Act-OMS</span>
-        </div>
-        
-        <div className="sidenav-toggle-container">
-          <label className="toggle-switch">
-            <input 
-              type="checkbox" 
-              checked={isCompact} 
-              onChange={onToggleSidenav} 
-            />
-            <span className="toggle-slider"></span>
-          </label>
         </div>
       </div>
 
